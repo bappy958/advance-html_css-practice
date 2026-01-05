@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sports club</title>
+    <style>
+        form .basic-info label{
+            display: block;
+            margin-top: 15px;
+            font-size: medium;
+            font-style: italic;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <section>
+            <h2>bappy khela ghor</h2>
+            <form>
+                <fieldset  class="basic-info">
+                    <legend>player basic information</legend>
+                    <label for="name">your name:</label>
+                <input type="text" id="name" name="name">
+                <label for="email">your email</label>
+                <input type="email" name="" id="email">
+                </fieldset>
+
+                <fieldset>
+                    <legend>sports info</legend>
+
+                    <input type="radio" name="sports" id="cricket">
+                    <label for="cricket">cricket</label>
+                    <input type="radio" name="sports" id="football">
+                    <label for="football">football</label>
+
+
+                </fieldset>
+                <fieldset>
+                    <legend> fav player</legend>
+                    <input type="checkbox" name="fav_player" id="leonel messi">
+                    <label for="leonel messi">Leonel Messi</label>
+                    <input type="checkbox" name="fav_player" id="ronaldo">
+                    <label for="ronaldo">Cristiano Ronaldo</label>
+                </fieldset>
+                <fieldset>
+                    <legend> extra info</legend>
+                    <textarea cols="50" rows="4" name="extra_info" id="extra_info"></textarea>
+
+                </fieldset>
+                <input type="submit" value="submit">
+                <input type="reset" value="clear">
+
+             </form>
+        </section>
+    </main>
+</body>
+</html>
